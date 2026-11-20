@@ -142,6 +142,8 @@ p {
 
 .tarjeta:hover {
     transform: translateY(-4px);
+    box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.08);
+    border-color: var(--texto-secundario);
 }
 
 .tarjeta h3 {
@@ -152,6 +154,10 @@ p {
 .tarjeta p {
     font-size: 0.9rem;
     margin-bottom: 0;
+}
+
+.tarjeta[data-detalle], a.tarjeta {
+    cursor: pointer;
 }
 
 /* Formulario */
@@ -513,4 +519,27 @@ input:focus, textarea:focus {
     text-decoration-color: var(--texto);
     opacity: 0.8;
 }
+
+h1, h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+}
+
+:root {
+    /* Mantén tus variables actuales y añade: */
+    --acento: #b45309; /* Ámbar cálido / dorado editorial */
+}
+
+body.oscuro {
+    --acento: #fbbf24;
+}
+
+.etiqueta-viaje {
+    color: var(--acento);
+}
+
+.checklist input[type="checkbox"] {
+    accent-color: var(--acento);
+}
+
 

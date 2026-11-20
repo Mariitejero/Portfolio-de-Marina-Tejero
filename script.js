@@ -88,13 +88,14 @@ const modalTitulo = document.getElementById('modal-titulo');
 const modalTexto = document.getElementById('modal-texto');
 const cerrarModal = document.getElementById('cerrar-modal');
 
-document.querySelectorAll('.tarjeta').forEach(tarjeta => {
+document.querySelectorAll('.tarjeta[data-detalle]').forEach(tarjeta => {
     tarjeta.addEventListener('click', () => {
         modalTitulo.textContent = tarjeta.querySelector('h3').textContent;
-        modalTexto.textContent = tarjeta.getAttribute('data-detalle') || 'Más información próximamente.';
+        modalTexto.textContent = tarjeta.getAttribute('data-detalle');
         modal.classList.remove('oculto');
     });
 });
+
 
 if (cerrarModal) {
     cerrarModal.addEventListener('click', () => modal.classList.add('oculto'));
