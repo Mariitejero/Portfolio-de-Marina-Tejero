@@ -18,34 +18,46 @@
     </header>
 
     <main>
-        <!-- Sección Inicio -->
-        <section id="inicio" class="seccion activa">
-            <h1>Diseño limpio.<br>Ideas claras.</h1>
-            <p>Bienvenido a mi espacio personal. Aquí comparto proyectos minimalistas enfocados en la sencillez y la funcionalidad.</p>
-            <button class="btn-principal" onclick="cambiarSeccion('proyectos')">Ver proyectos →</button>
-        </section>
 
-        <!-- Sección Proyectos -->
+
+    <!-- 1. SECCIÓN DE INICIO (Asegúrate de que se cierra antes de empezar los viajes) -->
+        <section id="inicio" class="seccion activa">       
+            <h1>Diseño limpio. <br> Ideas claras.</h1>
+            <p>Bienvenido a mi espacio personal...</p>
+            <button class="btn-principal" data-seccion="destinos">Ver proyectos →</button>
+        </section> <!-- Aquí cierra la sección de inicio -->
+
+    <!-- 2. SECCIÓN DE DESTINOS (Mueve todo el bloque de tus viajes AQUÍ DENTRO) -->
         <section id="proyectos" class="seccion">
             <h2>Viajes a futuro:</h2>
+
             <div class="grid-proyectos">
-                <a href="disneyland.html" class="tarjeta">
-                    <h3>DisneyLand París</h3>
-                    <p>El primer viaje que haremos en 2027.</p>
+                <!-- Tarjeta 1: Disneyland -->
+                <a class="tarjeta tarjeta-viaje tarjeta-disney" href="disneyland.html">
+                    <div class="tarjeta-contenido">
+                        <h3>Disneyland París</h3>
+                        <p>El primer viaje que haremos en 2027.</p>
+                    </div>
                 </a>
 
-                <a href="albania.html" class="tarjeta">
-                    <h3>Albania (Tirana)</h3>
-                    <p>Un buen destino para verano.</p>
+                <!-- Tarjeta 2: Albania -->
+                <a class="tarjeta tarjeta-viaje tarjeta-albania" href="#">
+                    <div class="tarjeta-contenido">
+                        <h3>Albania (Tirana)</h3>
+                        <p>Un buen destino para verano.</p>
+                    </div>
                 </a>
 
-                <a href="sorpresa.html" class="tarjeta">
-                    <h3>Destino sorpresa</h3>
-                    <p>Aún por descubrir.</p>
+                <!-- Tarjeta 3: Sorpresa -->
+                <a class="tarjeta tarjeta-viaje tarjeta-sorpresa" href="#">
+                    <div class="tarjeta-contenido">
+                        <h3>Destino sorpresa</h3>
+                        <p>Aún por descubrir.</p>
+                    </div>
                 </a>
             </div>
+        </section> <!-- Aquí cierra la sección de destinos -->
 
-        </section>
 
         <!-- Sección Contacto -->
         <section id="contacto" class="seccion">
@@ -59,6 +71,7 @@
             </form>
             <p id="mensaje-confirmacion" class="oculto">¡Gracias! Tu mensaje ha sido enviado.</p>
         </section>
+    
     </main>
 
     <footer>

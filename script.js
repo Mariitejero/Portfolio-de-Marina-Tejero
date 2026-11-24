@@ -166,3 +166,14 @@ if (fotosGaleria.length > 0 && lightbox) {
     });
 }
 
+// Navegación específica para el botón de la página de inicio
+const btnVerProyectos = document.querySelector('.btn-principal');
+
+if (btnVerProyectos) {
+    btnVerProyectos.addEventListener('click', () => {
+        // Llama a tu función existente para cambiar a la sección de destinos
+        cambiarSeccion('proyectos');
+    });
+}
+
+
