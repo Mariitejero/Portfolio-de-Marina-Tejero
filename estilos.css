@@ -164,7 +164,6 @@ p {
     color: #ffffff !important;
     font-size: 1.3rem;
     margin-bottom: 0.4rem;
-    font-family: 'Playfair Display', Georgia, serif;
 }
 
 .tarjeta-viaje p {
@@ -558,11 +557,6 @@ input:focus, textarea:focus {
 .enlace-hotel:hover {
     text-decoration-color: var(--texto);
     opacity: 0.8;
-}
-
-h1, h2 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-weight: 500;
 }
 
 :root {
